@@ -356,7 +356,7 @@ function tool4(m) {
 /* ---------- Info ---------- */
 const INFO = {
   about: ['Tentang LokalKit', `<div class="info"><p>LokalKit adalah kumpulan alat digital gratis untuk kebutuhan sehari-hari: kompres foto, foto ke PDF, nota dan surat izin, serta kalkulator HPP dan tabungan.</p><p>Semua alat berjalan sepenuhnya di browser Anda. Tidak ada akun, tidak ada watermark, dan tidak ada server yang memproses file Anda.</p></div>`],
-  contact: ['Kontak', `<div class="info"><p>Punya saran atau menemukan masalah? Kirim pesan ke <a href="mailto:halo@GANTI-DOMAIN-ANDA.com">halo@GANTI-DOMAIN-ANDA.com</a>.</p><p>Kami membaca setiap masukan dan membalas secepat mungkin.</p></div>`],
+  contact: ['Kontak', `<div class="info"><p>Punya saran atau menemukan masalah? Kirim pesan ke <a href="mailto:galanglang110510@gmail.com">galanglang110510@gmail.com</a>.</p><p>Kami membaca setiap masukan dan membalas secepat mungkin.</p></div>`],
   privacy: ['Kebijakan Privasi', `<div class="info"><p><b>Tidak ada file yang diunggah atau disimpan di server mana pun.</b> Seluruh pemrosesan foto, pembuatan PDF, nota, surat, dan perhitungan berjalan di browser Anda sendiri.</p><p>Data yang Anda ketik atau pilih hanya ada di memori perangkat selama halaman terbuka, lalu hilang saat Anda menutup alat atau halaman.</p><p>LokalKit tidak meminta akun dan tidak menjual data pribadi. Jika iklan ditampilkan, penyedia iklan pihak ketiga (misalnya Google AdSense) dapat memakai cookie sesuai kebijakan mereka sendiri; file Anda tetap tidak pernah dikirim ke mereka.</p></div>`]
 };
 const TOOLS = {
